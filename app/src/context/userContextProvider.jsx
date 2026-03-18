@@ -1,15 +1,15 @@
 import { useState } from "react";
 import userContext from "./userContext";
 
-const userContextProvider = ({children}) =>{
-    const [user,setUser ] = useState([])
+const UserContextProvider = ({children}) =>{
+    const [user,setUser ] = useState(null)
         return( 
-            <>
+        
             <userContext.Provider value={{user,setUser}}>
-            <children/>
+            {children}
             </userContext.Provider>
-            </>
+            
         )
 }
 
-export default userContextProvider
+export default UserContextProvider ;
